@@ -1,0 +1,27 @@
+[Default Applications]
+text/html=org.xfce.mousepad.desktop
+x-scheme-handler/http=brave-browser.desktop
+x-scheme-handler/https=brave-browser.desktop
+x-scheme-handler/about=brave-browser.desktop
+x-scheme-handler/unknown=brave-browser.desktop
+inode/directory=thunar.desktop
+image/png=feh.desktop
+application/vnd.openxmlformats-officedocument.presentationml.presentation=brave-browser.desktop
+text/plain=org.xfce.mousepad.desktop
+application/vnd.openxmlformats-officedocument.wordprocessingml.document=brave-browser.desktop
+video/mp4=brave-browser.desktop
+x-scheme-handler/claude-cli=claude-code-url-handler.desktop
+
+[Added Associations]
+text/plain=nvim.desktop;codium.desktop;org.xfce.mousepad.desktop;
+application/pdf=firefox.desktop;com.github.xournalpp.xournalpp.desktop;brave-browser.desktop;org.pwmt.zathura-pdf-poppler.desktop;
+image/png=feh.desktop;
+application/vnd.openxmlformats-officedocument.presentationml.presentation=brave-browser.desktop;
+text/x-makefile=org.xfce.mousepad.desktop;
+text/x-csrc=org.xfce.mousepad.desktop;
+text/html=brave-browser.desktop;org.xfce.mousepad.desktop;
+application/vnd.openxmlformats-officedocument.wordprocessingml.document=brave-browser.desktop;
+application/x-shellscript=org.xfce.mousepad.desktop;
+video/mp4=brave-browser.desktop;
+image/jpeg=feh.desktop;
+text/x-chdr=org.xfce.mousepad.desktop;
