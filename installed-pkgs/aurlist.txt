@@ -1,0 +1,8 @@
+brave-bin
+claude-code
+crunch
+dracula-gtk-theme
+nitrogen
+pipes.sh
+yay
+zoom
